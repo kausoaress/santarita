@@ -31,7 +31,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante1.jpg"
-                  alt="restaurante1"
+                  alt="Restaurante do Santa Rita Gigantes, foto 1"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -41,7 +41,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante2.jpg"
-                  alt="restaurante2"
+                  alt="Restaurante do Santa Rita Gigantes, foto 2"
                 />
               </Carousel.Item>
             </Carousel>
@@ -56,7 +56,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante3.jpg"
-                  alt="restaurante3"
+                  alt="Restaurante do Santa Rita Gigantes, foto 3"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -66,7 +66,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante4.jpg"
-                  alt="restaurante4"
+                  alt="Restaurante do Santa Rita Gigantes, foto 4"
                 />
               </Carousel.Item>
             </Carousel>
@@ -81,7 +81,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante5.jpg"
-                  alt="restaurante5"
+                  alt="Restaurante do Santa Rita Gigantes, foto 5"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -91,7 +91,7 @@ function CarouRestau() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Restaurante/restaurante6.jpg"
-                  alt="restaurante6"
+                  alt="Restaurante do Santa Rita Gigantes, foto 6"
                 />
               </Carousel.Item>
             </Carousel>

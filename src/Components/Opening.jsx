@@ -17,10 +17,10 @@ function Opening() {
                 Rod. Benevenuto Moretto km 6,5 - Bragança Pta
               </Card.Text>
               <Card.Text className="TextCard">
-                <strong>ABERTO TODOS OS DIAS AS:</strong>
+                <strong>ABERTO TODOS OS DIAS, DAS:</strong>
               </Card.Text>
               <p className="TextCard">
-                <strong>07:00 as 17:00</strong>
+                <strong>07:00 às 17:00</strong>
               </p>
             </Card.Body>
           </Card>

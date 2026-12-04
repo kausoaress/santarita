@@ -18,6 +18,7 @@ function Social() {
               style={{ marginLeft: "5px" }}
               href="https://www.facebook.com/pesqueirosantaritagigantes/"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <Image
                 className="SocialLogo"
@@ -27,7 +28,7 @@ function Social() {
               <h6
                 style={{color: "black", fontSize: "13px" }}
               >
-                face
+                Facebook
               </h6>
             </a>
           </Col>
@@ -37,6 +38,7 @@ function Social() {
               style={{ marginLeft: "5px" }}
               href="https://www.instagram.com/pesqueirosantaritagigantes/"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <Image
                 className="SocialLogo"
@@ -46,7 +48,7 @@ function Social() {
               <h6
                 style={{color: "black", fontSize: "13px" }}
               >
-                Insta
+                Instagram
               </h6>
             </a>
           </Col>
@@ -54,8 +56,9 @@ function Social() {
             <a
               className="link"
               style={{ marginLeft: "5px" }}
-              href="https://wa.me/5511993480155?text=Ola%2C+estou+entrando+em+contato+pelo+site+do+Santa+Rita+Gigantes+e+gostaria+de+saber+um+pouco+mais+sobre+o+pesqueiro."
+              href="https://wa.me/5511993480155?text=Ol%C3%A1%2C+estou+entrando+em+contato+pelo+site+do+Santa+Rita+Gigantes+e+gostaria+de+saber+um+pouco+mais+sobre+o+pesqueiro."
               target="_blank"
+              rel="noopener noreferrer"
             >
               <Image
                 className="SocialLogo"
@@ -65,7 +68,7 @@ function Social() {
               <h6
                 style={{color: "black", fontSize: "12px" }}
               >
-                Whats1
+                WhatsApp 1
               </h6>
             </a>
           </Col>
@@ -73,8 +76,9 @@ function Social() {
             <a
               className="link"
               style={{ marginLeft: "5px" }}
-              href="https://wa.me/5511987826354?text=Ola%2C+estou+entrando+em+contato+pelo+site+do+Santa+Rita+Gigantes+e+gostaria+de+saber+um+pouco+mais+sobre+o+pesqueiro."
+              href="https://wa.me/5511987826354?text=Ol%C3%A1%2C+estou+entrando+em+contato+pelo+site+do+Santa+Rita+Gigantes+e+gostaria+de+saber+um+pouco+mais+sobre+o+pesqueiro."
               target="_blank"
+              rel="noopener noreferrer"
             >
               <Image
                 className="SocialLogo"
@@ -84,7 +88,7 @@ function Social() {
               <h6
                 style={{color: "black", fontSize: "12px" }}
               >
-                Whats2
+                WhatsApp 2
               </h6>
             </a>
           </Col>
@@ -94,11 +98,12 @@ function Social() {
               style={{ marginLeft: "5px" }}
               href="mailto:joaovitorfernandes9@hotmail.com"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <Image
                 className="SocialLogo"
                 src="/icons/Email.png"
-                alt="Whatsapp"
+                alt="E-mail"
               />
               <h6
                 style={{color: "black", fontSize: "12px" }}

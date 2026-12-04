@@ -29,7 +29,7 @@ function NavFoot() {
           <div className="InfosFoot">
             <strong>Horário</strong>
             <div>Todos os dias</div>
-            <div>Das 07:00 as 17:00</div>
+            <div>Das 07:00 às 17:00</div>
           </div>
         </Col>
         <Col>

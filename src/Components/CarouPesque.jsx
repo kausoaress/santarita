@@ -25,7 +25,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro1.jpg"
-                  alt="pesqueiro1"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 1"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -35,7 +35,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro2.jpg"
-                  alt="pesqueiro2"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 2"
                 />
               </Carousel.Item>
             </Carousel>
@@ -50,7 +50,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro3.jpg"
-                  alt="pesqueiro3"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 3"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -60,7 +60,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro4.jpg"
-                  alt="pesqueiro4"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 4"
                 />
               </Carousel.Item>
             </Carousel>
@@ -75,7 +75,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro5.jpg"
-                  alt="pesqueiro5"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 5"
                 />
               </Carousel.Item>
               <Carousel.Item
@@ -85,7 +85,7 @@ function CarouPesque() {
                 <Image
                   className="d-flex CarrosselItem"
                   src="/img/Pesqueiro/pesqueiro6.jpg"
-                  alt="pesqueiro6"
+                  alt="Pesqueiro do Santa Rita Gigantes, foto 6"
                 />
               </Carousel.Item>
             </Carousel>

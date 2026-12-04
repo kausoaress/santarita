@@ -27,7 +27,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem1.jpg"
-                    alt="hospedagem1"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 1"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -37,7 +37,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem2.jpg"
-                    alt="hospedagem2"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 2"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -47,7 +47,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem7.jpg"
-                    alt="hospedagem7"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 7"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -57,7 +57,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem8.jpg"
-                    alt="hospedagem8"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 8"
                   />
                 </Carousel.Item>
               </Carousel>
@@ -72,7 +72,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem3.jpg"
-                    alt="hospedagem3"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 3"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -82,7 +82,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem4.jpg"
-                    alt="hospedagem4"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 4"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -92,7 +92,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem9.jpg"
-                    alt="hospedagem9"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 9"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -102,7 +102,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem10.jpg"
-                    alt="hospedagem10"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 10"
                   />
                 </Carousel.Item>
               </Carousel>
@@ -117,7 +117,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem5.jpg"
-                    alt="hospedagem5"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 5"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -127,7 +127,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem6.jpg"
-                    alt="hospedagem6"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 6"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -137,7 +137,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem11.jpg"
-                    alt="hospedagem11"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 11"
                   />
                 </Carousel.Item>
                 <Carousel.Item
@@ -147,7 +147,7 @@ function CarouHospe() {
                   <Image
                     className="d-flex CarrosselItem"
                     src="/img/Hospedagem/hospedagem12.jpg"
-                    alt="hospedagem12"
+                    alt="Hospedagem do Santa Rita Gigantes, foto 12"
                   />
                 </Carousel.Item>
               </Carousel>
