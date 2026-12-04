@@ -2,7 +2,7 @@ import { Html, Head, Main, NextScript } from 'next/document'
 
 export default function Document() {
   return (
-    <Html lang="en">
+    <Html lang="pt-BR">
       <Head >
       <meta name="google-site-verification" content="FpC6LRxq9Snfa273W4j5oaZ3eIQb0ry_VwTPO1FjItM" />
       <link rel="icon" href="/favicon.png" />

@@ -3,34 +3,34 @@ import Image from "react-bootstrap/Image";
 
 function InstaFotos() {
   return (
-    <div className="FontFamily" id="Social">
+    <div className="FontFamily" id="Fotos">
       <Container fluid className="GapVert Centro FocusInDaley">
         <div className="NoGap">
           <Image
             className="IMGSocial"
             src="/img/pesqueiro01.png"
-            alt="pesqueiro01"
+            alt="Foto 1 do Pesqueiro Santa Rita Gigantes"
           />
         </div>
         <div className="NoGap">
           <Image
             className="IMGSocial"
             src="/img/pesqueiro02.png"
-            alt="pesqueiro02"
+            alt="Foto 2 do Pesqueiro Santa Rita Gigantes"
           />
         </div>
         <div className="NoGap">
           <Image
             className="IMGSocial"
             src="/img/pesqueiro03.png"
-            alt="pesqueiro03"
+            alt="Foto 3 do Pesqueiro Santa Rita Gigantes"
           />
         </div>
         <div className="NoGap">
           <Image
             className="IMGSocial"
             src="/img/pesqueiro04.png"
-            alt="pesqueiro04"
+            alt="Foto 4 do Pesqueiro Santa Rita Gigantes"
           />
         </div>
       </Container>
